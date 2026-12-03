@@ -1,0 +1,42 @@
+{
+  "final_model": "logistic regression",
+  "n_train": 455,
+  "n_test": 114,
+  "target_sensitivity": 0.95,
+  "test_at_chosen_threshold": {
+    "threshold": 0.5088,
+    "roc_auc": 0.996031746031746,
+    "sensitivity": 0.9285714285714286,
+    "specificity": 0.9861111111111112,
+    "precision": 0.975,
+    "f1": 0.9512195121951219,
+    "brier": 0.021313139001192274,
+    "true_positives": 39,
+    "false_negatives": 3,
+    "true_negatives": 71,
+    "false_positives": 1
+  },
+  "test_at_0.5_threshold": {
+    "threshold": 0.5,
+    "roc_auc": 0.996031746031746,
+    "sensitivity": 0.9285714285714286,
+    "specificity": 0.9861111111111112,
+    "precision": 0.975,
+    "f1": 0.9512195121951219,
+    "brier": 0.021313139001192274,
+    "true_positives": 39,
+    "false_negatives": 3,
+    "true_negatives": 71,
+    "false_positives": 1
+  },
+  "top_coefficients_standardized": {
+    "texture_worst": 1.434,
+    "radius_se": 1.233,
+    "symmetry_worst": 1.061,
+    "concave_points_mean": 0.953,
+    "concavity_worst": 0.911,
+    "area_se": 0.909,
+    "compactness_se": -0.907,
+    "area_worst": 0.9
+  }
+}
